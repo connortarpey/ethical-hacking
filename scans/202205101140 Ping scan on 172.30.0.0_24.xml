@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="iso-8859-1"?>
+<?xml-stylesheet href="file:///C:/Program Files (x86)/Nmap/nmap.xsl" type="text/xsl"?><nmaprun start="1652208005" profile_name="Ping scan" xmloutputversion="1.04" scanner="nmap" version="7.40" startstr="Tue May 10 11:40:05 2022" args="nmap -sn 172.30.0.0/24"><verbose level="0"></verbose><debugging level="0"></debugging><output type="interactive">
+Starting Nmap 7.40 ( https://nmap.org ) at 2022-05-10 11:40 Pacific Daylight Time
+Nmap scan report for 172.30.0.2
+mass_dns: warning: Unable to determine any DNS servers. Reverse DNS is disabled. Try using --system-dns or specify valid servers with --dns-servers
+Host is up (0.00s latency).
+MAC Address: 00:50:56:AB:F1:5E (VMware)
+Nmap scan report for 172.30.0.7
+Host is up (0.00s latency).
+MAC Address: 00:50:56:AB:F1:AE (VMware)
+Nmap scan report for 172.30.0.55
+Host is up (0.00s latency).
+MAC Address: 00:50:56:AB:DB:6C (VMware)
+Nmap scan report for 172.30.0.10
+Host is up.
+Nmap done: 256 IP addresses (4 hosts up) scanned in 5.64 seconds
+</output><host comment=""><status state="up"></status><address addrtype="ipv4" vendor="" addr="172.30.0.2"></address><address addrtype="mac" vendor="VMware" addr="00:50:56:AB:F1:5E"></address><hostnames></hostnames><ports></ports><os></os><uptime lastboot="" seconds=""></uptime><tcpsequence index="" values="" difficulty=""></tcpsequence><ipidsequence values="" class=""></ipidsequence><tcptssequence values="" class=""></tcptssequence></host><host comment=""><status state="up"></status><address addrtype="ipv4" vendor="" addr="172.30.0.7"></address><address addrtype="mac" vendor="VMware" addr="00:50:56:AB:F1:AE"></address><hostnames></hostnames><ports></ports><os></os><uptime lastboot="" seconds=""></uptime><tcpsequence index="" values="" difficulty=""></tcpsequence><ipidsequence values="" class=""></ipidsequence><tcptssequence values="" class=""></tcptssequence></host><host comment=""><status state="up"></status><address addrtype="ipv4" vendor="" addr="172.30.0.55"></address><address addrtype="mac" vendor="VMware" addr="00:50:56:AB:DB:6C"></address><hostnames></hostnames><ports></ports><os></os><uptime lastboot="" seconds=""></uptime><tcpsequence index="" values="" difficulty=""></tcpsequence><ipidsequence values="" class=""></ipidsequence><tcptssequence values="" class=""></tcptssequence></host><host comment=""><status state="up"></status><address addrtype="ipv4" vendor="" addr="172.30.0.10"></address><hostnames></hostnames><ports></ports><os></os><uptime lastboot="" seconds=""></uptime><tcpsequence index="" values="" difficulty=""></tcpsequence><ipidsequence values="" class=""></ipidsequence><tcptssequence values="" class=""></tcptssequence></host><runstats><finished timestr="Tue May 10 11:40:10 2022" time="1652208010"></finished><hosts down="252" total="256" up="4"></hosts></runstats></nmaprun>
